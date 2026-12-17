@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>五类资产分析 · 一期本地化部署排期方案 v2（12/30 交付版）</title>
+<title>五类资产分析 · 一期本地化部署排期方案 v3（12/30 交付版 · 范围增补）</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -265,6 +265,7 @@ td.n,th.n{text-align:left;white-space:nowrap}
       <h1>五类资产分析 · 一期本地化部署排期方案</h1>
       <div class="chips">
         <span class="chip hot">2026-12-30 现场交付</span>
+        <span class="chip">v3 · 12/17 范围增补（节点不变）</span>
         <span class="chip">周期 2026-12-15 → 2026-12-30</span>
         <span class="chip">12 个工作日</span>
         <span class="chip">投入 6 人</span>
@@ -309,6 +310,8 @@ td.n,th.n{text-align:left;white-space:nowrap}
         <li>五类资产分别交付各自适用的收益指标和分析结果，具体以各类确认的指标清单为准</li>
         <li>估值表 / 交易流水上传（固定模板）与基础校验、解析入库（<b>已完成</b>）</li>
         <li>在小程序中展示五类资产，可切换</li>
+        <li>资产收益汇总（系统首页）：五类资产一屏汇总，按全部 / 场内 / 场外展示只数、期末浮盈、已实现收益与合计，点击卡片可进入对应资产页面</li>
+        <li>自定义区间分析：任选起止日期提交后台计算，完成后各分析页面按该区间展示指标与图表</li>
         <li>本地离线部署包、数据备份</li>
         <li>0.5 天操作培训</li>
       </ul>
@@ -397,6 +400,16 @@ td.n,th.n{text-align:left;white-space:nowrap}
     <div class="g-row">
       <div class="g-label"><span class="name">在小程序中展示五类资产</span><em>3 天</em></div>
       <div class="g-track"><div class="bar b-sys" style="left:50%;width:25%" title="可切换查看五类资产">可切换查看五类资产</div></div>
+    </div>
+
+    <div class="g-row">
+      <div class="g-label"><span class="name">资产收益汇总页（系统首页）</span><em>原型已完成</em></div>
+      <div class="g-track"><div class="bar b-sys" style="left:50%;width:25%" title="五类资产一屏汇总：页面原型 12/17 已完成，12/23–12/25 接入真实数据">原型已完成 · 接入数据</div></div>
+    </div>
+
+    <div class="g-row">
+      <div class="g-label"><span class="name">自定义区间计算（异步任务）</span><em>6 天</em></div>
+      <div class="g-track"><div class="bar b-sys" style="left:25%;width:50%" title="12/18 确认区间口径，12/21–12/25 开发后台计算，12/28 试运行核对">区间计算任务与各页面切换</div></div>
     </div>
 
     <div class="g-row">
@@ -537,6 +550,20 @@ td.n,th.n{text-align:left;white-space:nowrap}
             <td><span class="st st-doing">开发中</span></td>
           </tr>
           <tr>
+            <td>资产收益汇总页（系统首页）</td>
+            <td class="n">12/23 – 12/25</td>
+            <td><span class="owner">我方</span></td>
+            <td>五类资产一屏汇总，按全部 / 场内 / 场外展示只数、期末浮盈、已实现收益与合计，作为系统默认首页，卡片可点击进入对应资产页面；<b>页面原型 12/17 已在演示环境确认</b>，12/23–12/25 接入真实数据</td>
+            <td><span class="st st-doing">开发中</span></td>
+          </tr>
+          <tr>
+            <td>自定义区间计算（异步任务）</td>
+            <td class="n">12/18 – 12/25</td>
+            <td><span class="owner">我方</span></td>
+            <td>任选起止日期提交后台计算，展示任务进度、排队与取消；计算完成后各分析页面按该区间展示指标与图表，按交易日重新计算收益、波动、回撤等指标，可删除任务恢复默认区间；<b>12/28 试运行核对</b></td>
+            <td><span class="st st-todo">待启动</span></td>
+          </tr>
+          <tr>
             <td>部署电脑试装及离线打包</td>
             <td class="n">12/21 – 12/23</td>
             <td><span class="owner">我方</span></td>
@@ -619,6 +646,7 @@ td.n,th.n{text-align:left;white-space:nowrap}
     <p><b>为按期在 12/30 交付，请一并确认以下工作安排：</b></p>
     <ul style="margin-top:6px">
       <li><b>本期范围</b>：一期按各类资产已确认的指标清单交付；短期交易判断、投资风格、持仓结构特征、多基准对照移入二期</li>
+      <li><b>范围增补（12/17）</b>：资产收益汇总页、自定义区间计算纳入本期交付，页面原型已在演示环境完成；系统开发并入 12/23–12/25 原计划，试运行（12/25–12/28）增加相应抽样核对，<b>12/30 交付节点不变</b></li>
       <li><b>并行推进</b>：收益计算与系统开发同时开展。系统依次完成原型方案确认、上传测试、页面开发和本地安装</li>
       <li><b>提前检查债券数据</b>：12/15–12/17 同步核债券数据，12/17 明确缺失字段、受影响指标及补数安排</li>
       <li><b>提前准备部署环境</b>：双方于 12/21 前确认部署电脑并落实管理员权限，12/21–12/24 完成电脑试装和离线安装包制作，12/30 到渤银现场安装</li>
@@ -690,6 +718,8 @@ td.n,th.n{text-align:left;white-space:nowrap}
       <li><b>口径一致</b>：按已确认的计算口径，对各类资产的指标结果进行抽样核对</li>
       <li><b>上传和计算</b>：验证首次上传符合模板的估值表和流水后，系统能读取数据、计算并更新相关页面。补传与重复上传的处理效果按一期使用说明中的场景现场验证</li>
       <li><b>页面可用</b>：小程序内 5 类资产页面可正常切换，数据与核对结果一致</li>
+      <li><b>汇总与首页</b>：系统默认打开资产收益汇总页，五类资产卡片数据与各自资产页面一致；全部 = 场内 + 场外，期末浮盈 + 已实现收益 = 合计</li>
+      <li><b>自定义区间</b>：任选起止日期提交计算，完成后各分析页面按所选区间展示；删除任务或恢复默认后回到默认区间，指标与默认区间结果一致</li>
       <li><b>本地可用</b>：部署电脑在断网状态下可启动、上传、计算；电脑重启后系统自动恢复运行，原有数据可继续使用</li>
       <li><b>结果交付与培训</b>：交付各类资产的计算结果，完成操作培训</li>
     </ul>
@@ -702,7 +732,7 @@ td.n,th.n{text-align:left;white-space:nowrap}
   </div>
 
   <div class="foot">
-    <span>渤银理财 · 五类资产分析本地化部署｜一期排期方案 v2（12/30 交付）</span>
+    <span>渤银理财 · 五类资产分析本地化部署｜一期排期方案 v3（12/30 交付 · 12/17 范围增补）</span>
     <span>周期 2026-12-15 – 2026-12-30｜12 个工作日｜6 人｜实施方：汇成基金</span>
   </div>
 </div>
